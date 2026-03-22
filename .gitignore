@@ -1,0 +1,6 @@
+.idea
+cmake-build-*/
+*.o
+*.d
+CMakeFiles/
+.DS_Store
